@@ -1,0 +1,25 @@
+Algorithm,N,Scenario,Time_us
+Linear Search,100,mixed,0.029900
+Binary Search,100,mixed,0.021000
+Linear Search,1000,mixed,0.472100
+Binary Search,1000,mixed,0.033000
+Linear Search,10000,mixed,3.832100
+Binary Search,10000,mixed,0.099100
+Linear Search,100000,mixed,41.942200
+Binary Search,100000,mixed,0.250600
+Bubble Sort,100,random,35.000000
+Merge Sort,100,random,57.760000
+Bubble Sort,1000,random,3566.920000
+Merge Sort,1000,random,453.880000
+Bubble Sort,5000,random,89291.360000
+Merge Sort,5000,random,2863.060000
+Bubble Sort,10000,random,311160.360000
+Merge Sort,10000,random,5174.980000
+Backtracking,5,normal,3.080000
+Backtracking,5,worst,0.740000
+Backtracking,10,normal,4.760000
+Backtracking,10,worst,4.840000
+Backtracking,15,normal,85.940000
+Backtracking,15,worst,139.340000
+Backtracking,20,normal,4230.140000
+Backtracking,20,worst,4939.660000
